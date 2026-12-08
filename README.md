@@ -42,3 +42,8 @@ Notebook được xây dựng bằng Python và có thể chạy trên Google Co
 - NumPy
 - Scikit-learn
 - Matplotlib
+  ### 6. Kết quả thực nghiệm
+
+Các file kết quả thực nghiệm bao gồm bảng so sánh hiệu suất của ba mô hình và kết quả dự đoán trên tập dữ liệu kiểm tra.
+
+[**Tải xuống kết quả thực nghiệm (ZIP)**](https://drive.google.com/file/d/1avT_tpaPWKgOUO85esfGZO9H2Bx0j_lu/view?usp=sharing)
