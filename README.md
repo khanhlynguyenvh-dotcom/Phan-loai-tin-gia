@@ -31,10 +31,9 @@ Mô hình Decision Tree đạt kết quả tốt nhất với F1-score là 0.996
 
 ## 5. Code thực nghiệm
 
-File mã nguồn: `Fake_News_Detection_Experiment (1).ipynb`
+File mã nguồn: [Fake_News_Detection_Experiment (1).ipynb](https://github.com/khanhlynguyenvh-dotcom/Phan-loai-tin-gia/blob/main/Fake_News_Detection_Experiment%20%281%29.ipynb)
 
 Notebook được xây dựng bằng Python và có thể chạy trên Google Colab.
-
 ## 6. Công cụ sử dụng
 
 - Python
